@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ndaru Luxury Suites by Le Muguet | Boutique Hotel in Kigali, Rwanda</title>
+<meta name="description" content="Ndaru Luxury Suites by Le Muguet in Nyarutarama, Kigali (100 m from MTN Center Kigali). Elegant suites, outdoor pool, kids' pool, spa, sauna, gym, Rooftop BBQ & Bar, and complimentary full breakfast.">
+<meta property="og:title" content="Ndaru Luxury Suites by Le Muguet | Kigali, Rwanda">
+<meta property="og:description" content="Boutique luxury suites in Nyarutarama with pool, spa, gym, Rooftop BBQ & Bar, and free full breakfast.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/hero.jpg">
+<link rel="icon" href="images/logo.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<!-- Local SEO Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Hotel",
+  "name": "Ndaru Luxury Suites by Le Muguet",
+  "description": "Boutique luxury hotel and serviced-suite property in Nyarutarama, Kigali, 100 m from MTN Center Kigali. Features outdoor pool, kids' pool, spa, sauna, steam room, gym, yoga classes, restaurant, Rooftop BBQ & Bar, and complimentary full breakfast.",
+  "telephone": "+250788167904",
+  "email": "ndaruluxurybylemuguet@gmail.com",
+  "priceRange": "$87–$105+ USD",
+  "currenciesAccepted": "RWF, USD",
+  "paymentAccepted": "Cash, Visa, Mastercard, Diners Club",
+  "petsAllowed": false,
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2a KG 519 St, Nyarutarama",
+    "addressLocality": "Kigali",
+    "addressCountry": "RW"
+  },
+  "checkinTime": "14:00",
+  "checkoutTime": "11:00",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.4",
+    "reviewCount": "126"
+  }
+}
+</script>
+
+<style>
+:root {
+  --gold: #c9a24b;
+  --gold-light: #e5cb84;
+  --gold-dark: #9c7a2c;
+  --green: #14513a;
+  --green-dark: #09261b;
+  --green-deep: #051811;
+  --cream: #faf7f0;
+  --cream-dark: #f0eadc;
+  --ink: #1c1c1a;
+  --muted: #5a5a55;
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Montserrat', Arial, sans-serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--sans);
+  font-weight: 300;
+  color: var(--ink);
+  background: var(--cream);
+  line-height: 1.75;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+button, input, select { font-family: inherit; }
+h1, h2, h3, h4 { font-family: var(--serif); font-weight: 500; }
+
+/* ---------- HEADER ---------- */
+header {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 6%;
+  transition: background .4s var(--ease), padding .4s var(--ease), box-shadow .4s var(--ease);
+}
+header.scrolled {
+  background: rgba(9, 38, 27, 0.96);
+  backdrop-filter: blur(10px);
+  padding: 12px 6%;
+  box-shadow: 0 4px 28px rgba(0, 0, 0, 0.28);
+  border-bottom: 1px solid rgba(201, 162, 75, 0.2);
+}
+.brand img { height: 54px; width: auto; transition: height .35s var(--ease); }
+header.scrolled .brand img { height: 42px; }
+
+nav { display: flex; align-items: center; gap: 26px; }
+nav a {
+  color: #fff;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 400;
+  position: relative;
+  padding: 4px 0;
+  transition: color .3s;
+}
+nav a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0;
+  height: 1px;
+  background: var(--gold);
+  transition: width .3s var(--ease);
+}
+nav a:hover { color: var(--gold-light); }
+nav a:hover::after { width: 100%; }
+
+.nav-cta {
+  border: 1px solid var(--gold);
+  padding: 10px 22px;
+  color: var(--gold-light);
+  background: transparent;
+  cursor: pointer;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  transition: all .3s var(--ease);
+}
+.nav-cta:hover { background: var(--gold); color: var(--green-dark); }
+
+.currency-toggle {
+  display: inline-flex;
+  border: 1px solid rgba(201, 162, 75, 0.45);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.currency-toggle button {
+  background: transparent;
+  border: 0;
+  color: #d7e0db;
+  font-size: 0.65rem;
+  letter-spacing: 0.14em;
+  padding: 6px 10px;
+  cursor: pointer;
+  transition: .25s;
+}
+.currency-toggle button.active { background: var(--gold); color: var(--green-dark); font-weight: 600; }
+
+.burger {
+  display: none;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  width: 30px;
+  height: 22px;
+  position: relative;
+  z-index: 120;
+}
+.burger span {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 1.5px;
+  background: var(--gold);
+  transition: .35s var(--ease);
+}
+.burger span:nth-child(1) { top: 0; }
+.burger span:nth-child(2) { top: 10px; }
+.burger span:nth-child(3) { top: 20px; }
+.burger.active span:nth-child(1) { top: 10px; transform: rotate(45deg); }
+.burger.active span:nth-child(2) { opacity: 0; }
+.burger.active span:nth-child(3) { top: 10px; transform: rotate(-45deg); }
+
+.nav-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  z-index: 95;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .35s;
+}
+.nav-backdrop.open { opacity: 1; pointer-events: auto; }
+
+/* ---------- HERO ---------- */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  padding: 130px 6% 120px;
+  background:
+    linear-gradient(180deg, rgba(9, 38, 27, 0.64) 0%, rgba(9, 38, 27, 0.36) 45%, rgba(9, 38, 27, 0.88) 100%),
+    url('images/hero.jpg') center/cover no-repeat;
+  background-color: var(--green-dark);
+}
+.hero-inner { max-width: 860px; animation: fadeUp 1.1s var(--ease) both; }
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(26px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.hero .logo-big { height: 132px; width: auto; margin: 0 auto 24px; filter: drop-shadow(0 8px 24px rgba(0,0,0,0.35)); }
+.eyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  margin-bottom: 16px;
+}
+.hero h1 {
+  font-size: clamp(2.6rem, 6.2vw, 4.9rem);
+  line-height: 1.08;
+  font-weight: 400;
+  margin-bottom: 22px;
+}
+.hero h1 em { color: var(--gold-light); font-style: italic; }
+.hero p.sub {
+  font-size: 1.02rem;
+  max-width: 630px;
+  margin: 0 auto 38px;
+  color: rgba(255,255,255,0.88);
+}
+
+.btn {
+  display: inline-block;
+  padding: 15px 36px;
+  background: var(--gold);
+  color: var(--green-dark);
+  font-size: 0.73rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 600;
+  border: 1px solid var(--gold);
+  transition: all .35s var(--ease);
+  cursor: pointer;
+  margin: 6px;
+}
+.btn:hover { background: transparent; color: var(--gold-light); }
+.btn.ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,0.65); }
+.btn.ghost:hover { background: #fff; color: var(--green-dark); border-color: #fff; }
+
+/* ---------- FLOATING BOOKING BAR ---------- */
+.booking-bar {
+  position: relative;
+  z-index: 20;
+  max-width: 1120px;
+  margin: -58px auto 0;
+  background: #fff;
+  box-shadow: 0 24px 60px rgba(9, 38, 27, 0.14);
+  border-top: 3px solid var(--gold);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr) auto;
+  align-items: stretch;
+}
+.bb-field {
+  padding: 20px 22px;
+  border-right: 1px solid #ece6d8;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.bb-field label {
+  font-size: 0.62rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.bb-field input, .bb-field select {
+  border: 0;
+  background: transparent;
+  font-size: 0.9rem;
+  color: var(--ink);
+  font-weight: 400;
+  outline: none;
+  width: 100%;
+  cursor: pointer;
+}
+.bb-submit {
+  background: var(--green);
+  color: #fff;
+  border: 0;
+  padding: 0 34px;
+  font-size: 0.74rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .3s;
+}
+.bb-submit:hover { background: var(--gold); color: var(--green-dark); }
+
+/* ---------- SHARED ---------- */
+section { padding: 108px 6%; }
+.wrap { max-width: 1180px; margin: 0 auto; }
+.head { text-align: center; margin-bottom: 60px; }
+.head .eyebrow { color: var(--gold-dark); margin-bottom: 12px; }
+.head h2 { font-size: clamp(2.1rem, 4.2vw, 3.35rem); color: var(--green); line-height: 1.15; }
+.head p.lead { max-width: 620px; margin: 16px auto 0; color: var(--muted); font-size: 0.94rem; }
+.orn { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 18px; }
+.orn::before, .orn::after { content: ''; width: 58px; height: 1px; background: var(--gold); }
+.orn i { width: 7px; height: 7px; background: var(--gold); transform: rotate(45deg); }
+.dark { background: var(--green-dark); color: #fff; }
+.dark .head h2 { color: #fff; }
+.dark .head .eyebrow { color: var(--gold-light); }
+.dark .head p.lead { color: #c7d3cc; }
+.reveal { opacity: 0; transform: translateY(30px); transition: opacity .85s var(--ease), transform .85s var(--ease); }
+.reveal.show { opacity: 1; transform: none; }
+
+/* ---------- ABOUT ---------- */
+.about-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 76px; align-items: center; }
+.about-img { position: relative; }
+.about-img img { width: 100%; height: 560px; object-fit: cover; background: #cfd8d3; box-shadow: 0 22px 50px rgba(0,0,0,0.12); }
+.about-img::before {
+  content: '';
+  position: absolute;
+  inset: -18px 18px 18px -18px;
+  border: 1px solid var(--gold);
+  z-index: -1;
+}
+.about-badge {
+  position: absolute;
+  bottom: -24px;
+  right: -24px;
+  background: var(--green-dark);
+  color: #fff;
+  padding: 22px 26px;
+  border: 1px solid rgba(201,162,75,0.45);
+  text-align: center;
+}
+.about-badge b { display: block; font-family: var(--serif); font-size: 2.3rem; color: var(--gold-light); line-height: 1; }
+.about-badge span { font-size: 0.62rem; letter-spacing: 0.24em; text-transform: uppercase; color: #c7d4cd; }
+.about-text h2 { font-size: clamp(2.1rem, 3.6vw, 3rem); color: var(--green); line-height: 1.18; margin-bottom: 22px; }
+.about-text p { margin-bottom: 18px; color: #444; font-size: 0.95rem; }
+.landmarks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 20px;
+  margin: 26px 0 0;
+  padding: 18px 20px;
+  background: #fff;
+  border-left: 3px solid var(--gold);
+  font-size: 0.84rem;
+  color: var(--ink);
+}
+.landmarks div strong { color: var(--green); display: block; font-weight: 500; }
+.stats { display: flex; gap: 36px; margin-top: 30px; flex-wrap: wrap; border-top: 1px solid #e4dcc8; padding-top: 26px; }
+.stats div b { display: block; font-family: var(--serif); font-size: 2.4rem; color: var(--gold-dark); font-weight: 600; line-height: 1; }
+.stats div span { font-size: 0.64rem; letter-spacing: 0.2em; text-transform: uppercase; color: #666; }
+
+/* ---------- SUITES ---------- */
+.suites { background: #fff; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 32px; }
+.card {
+  background: var(--cream);
+  overflow: hidden;
+  transition: transform .45s var(--ease), box-shadow .45s var(--ease);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+}
+.card:hover { transform: translateY(-8px); box-shadow: 0 24px 48px rgba(9, 38, 27, 0.13); }
+.card .pic { overflow: hidden; height: 245px; position: relative; background: #cfd8d3; }
+.card .pic img { width: 100%; height: 100%; object-fit: cover; transition: transform .85s var(--ease); }
+.card:hover .pic img { transform: scale(1.06); }
+.tag {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: rgba(9, 38, 27, 0.88);
+  color: var(--gold-light);
+  font-size: 0.6rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 5px 11px;
+}
+.card .body { padding: 26px 28px; display: flex; flex-direction: column; flex: 1; }
+.card h3 { font-size: 1.7rem; color: var(--green); margin-bottom: 6px; }
+.card .size { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-dark); font-weight: 500; margin-bottom: 10px; }
+.card p { font-size: 0.88rem; color: #555; margin-bottom: 16px; }
+.perks { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 20px; }
+.perks span {
+  font-size: 0.66rem;
+  color: var(--green);
+  background: rgba(20, 81, 58, 0.07);
+  padding: 4px 9px;
+}
+.card .row {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #e6dfcc;
+  padding-top: 16px;
+}
+.price { font-family: var(--serif); font-size: 1.32rem; color: var(--gold-dark); font-weight: 600; }
+.price small { font-family: var(--sans); font-size: 0.68rem; color: #777; font-weight: 300; }
+.reserve-btn {
+  background: none;
+  border: 1px solid var(--green);
+  color: var(--green);
+  padding: 8px 16px;
+  font-size: 0.66rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 500;
+  cursor: pointer;
+  transition: .3s;
+}
+.reserve-btn:hover { background: var(--green); color: #fff; }
+.note { text-align: center; font-size: 0.78rem; color: #777; margin-top: 32px; }
+
+/* ---------- AMENITIES ---------- */
+.amen { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; }
+.amen-item {
+  border: 1px solid rgba(201, 162, 75, 0.35);
+  padding: 34px 24px;
+  text-align: center;
+  transition: background .35s, border-color .35s, transform .35s var(--ease);
+}
+.amen-item:hover { background: rgba(201, 162, 75, 0.08); border-color: var(--gold); transform: translateY(-4px); }
+.amen-item svg { width: 30px; height: 30px; stroke: var(--gold-light); fill: none; stroke-width: 1.4; margin: 0 auto 16px; }
+.amen-item h3 { font-size: 1.36rem; color: #fff; margin-bottom: 8px; }
+.amen-item p { font-size: 0.84rem; color: #c7d3cc; }
+
+/* ---------- GALLERY ---------- */
+.gallery { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 245px; gap: 14px; }
+.gallery figure { overflow: hidden; background: #cfd8d3; cursor: pointer; position: relative; }
+.gallery figure:nth-child(1) { grid-column: span 2; grid-row: span 2; }
+.gallery figure:nth-child(4) { grid-column: span 2; }
+.gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform .85s var(--ease); }
+.gallery figure::after {
+  content: attr(data-caption);
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 20px 18px 14px;
+  background: linear-gradient(transparent, rgba(9, 38, 27, 0.84));
+  color: #fff;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  opacity: 0;
+  transition: opacity .35s;
+}
+.gallery figure:hover img { transform: scale(1.07); }
+.gallery figure:hover::after { opacity: 1; }
+
+/* Lightbox */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 24, 17, 0.95);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  z-index: 250;
+  padding: 30px;
+}
+.lightbox.open { display: flex; }
+.lightbox img { max-height: 82vh; max-width: 90vw; object-fit: contain; box-shadow: 0 20px 60px rgba(0,0,0,0.5); }
+.lb-cap { color: var(--gold-light); font-size: 0.76rem; letter-spacing: 0.22em; text-transform: uppercase; margin-top: 16px; }
+.lb-close, .lb-prev, .lb-next {
+  position: absolute;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(201,162,75,0.4);
+  color: #fff;
+  cursor: pointer;
+  transition: .25s;
+  width: 46px;
+  height: 46px;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.lb-close:hover, .lb-prev:hover, .lb-next:hover { background: var(--gold); color: var(--green-dark); }
+.lb-close { top: 24px; right: 28px; }
+.lb-prev { left: 24px; top: 50%; transform: translateY(-50%); }
+.lb-next { right: 24px; top: 50%; transform: translateY(-50%); }
+
+/* ---------- REVIEWS ---------- */
+.reviews-sec { background: #fff; }
+.score { display: flex; justify-content: center; gap: 46px; flex-wrap: wrap; margin-bottom: 54px; text-align: center; }
+.score div b { display: block; font-family: var(--serif); font-size: 2.9rem; color: var(--gold-dark); line-height: 1; }
+.score div span { font-size: 0.66rem; letter-spacing: 0.18em; text-transform: uppercase; color: #666; }
+.subscores {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px 28px;
+  margin-bottom: 46px;
+  padding: 16px 24px;
+  background: var(--cream);
+  font-size: 0.78rem;
+  color: var(--green);
+}
+.subscores strong { color: var(--gold-dark); margin-left: 4px; }
+.reviews { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 26px; }
+.review {
+  background: var(--cream);
+  padding: 32px;
+  position: relative;
+  border-top: 3px solid var(--gold);
+  display: flex;
+  flex-direction: column;
+}
+.review::before {
+  content: '\201C';
+  position: absolute;
+  top: 0;
+  right: 22px;
+  font-family: var(--serif);
+  font-size: 5.2rem;
+  color: rgba(201, 162, 75, 0.25);
+  line-height: 1;
+}
+.stars { color: var(--gold); letter-spacing: 0.2em; margin-bottom: 12px; font-size: 0.9rem; }
+.review p { font-size: 0.9rem; color: #444; margin-bottom: 20px; }
+.who { margin-top: auto; font-weight: 500; color: var(--green); font-size: 0.85rem; }
+.who small { display: block; font-weight: 300; color: #888; font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; margin-top: 2px; }
+
+/* ---------- CONTACT ---------- */
+.contact-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 56px; align-items: stretch; }
+.info { display: flex; flex-direction: column; gap: 22px; }
+.info h3 { font-size: 2rem; color: var(--gold-light); margin-bottom: 4px; }
+.item small { display: block; font-size: 0.64rem; letter-spacing: 0.26em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 4px; }
+.item a, .item p { font-size: 0.96rem; color: #fff; word-break: break-word; }
+.item a:hover { color: var(--gold-light); }
+.policies-note { font-size: 0.82rem; color: #c7d3cc; border-top: 1px solid rgba(201,162,75,0.28); padding-top: 16px; line-height: 1.7; }
+.map { min-height: 460px; border: 1px solid rgba(201, 162, 75, 0.45); overflow: hidden; }
+.map iframe { width: 100%; height: 100%; min-height: 460px; border: 0; filter: grayscale(0.2) contrast(1.04); }
+
+/* ---------- FOOTER ---------- */
+footer { background: var(--green-deep); color: #9fb1a8; text-align: center; padding: 66px 6% 36px; font-size: 0.8rem; }
+footer img { height: 86px; margin: 0 auto 18px; }
+footer .links { display: flex; justify-content: center; gap: 28px; flex-wrap: wrap; margin: 20px 0 26px; }
+footer .links a { color: var(--gold-light); font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; }
+footer .links a:hover { color: #fff; }
+
+/* ---------- BOOKING MODAL ---------- */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 24, 17, 0.82);
+  backdrop-filter: blur(6px);
+  z-index: 300;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.modal.open { display: flex; }
+.modal-box {
+  background: var(--cream);
+  max-width: 520px;
+  width: 100%;
+  padding: 40px 36px;
+  position: relative;
+  border-top: 4px solid var(--gold);
+  box-shadow: 0 30px 80px rgba(0,0,0,0.45);
+}
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  background: none;
+  border: 0;
+  font-size: 1.8rem;
+  color: var(--muted);
+  cursor: pointer;
+}
+.modal-box h3 { font-size: 2rem; color: var(--green); margin-bottom: 6px; }
+.modal-box p.sub { font-size: 0.86rem; color: var(--muted); margin-bottom: 24px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+.form-group { margin-bottom: 14px; }
+.form-group label {
+  display: block;
+  font-size: 0.64rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.form-group input, .form-group select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d9d0bb;
+  background: #fff;
+  font-size: 0.9rem;
+  outline: none;
+}
+.form-group input:focus, .form-group select:focus { border-color: var(--gold); }
+.estimate-box {
+  background: #fff;
+  border-left: 3px solid var(--green);
+  padding: 14px 16px;
+  margin: 18px 0 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.86rem;
+}
+.estimate-box strong { font-family: var(--serif); font-size: 1.5rem; color: var(--green); }
+.modal-box .btn { width: 100%; margin: 0; text-align: center; }
+
+/* ---------- FLOATING WHATSAPP ---------- */
+.wa {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 90;
+  background: #25d366;
+  color: #fff;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  transition: transform .3s var(--ease);
+}
+.wa:hover { transform: scale(1.08); }
+.wa svg { width: 28px; height: 28px; fill: #fff; }
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 1020px) {
+  .booking-bar { grid-template-columns: 1fr 1fr; margin-top: 0; max-width: 100%; }
+  .bb-field { border-bottom: 1px solid #ece6d8; }
+  .bb-submit { grid-column: span 2; padding: 18px; }
+}
+@media (max-width: 960px) {
+  .about-grid, .contact-grid { grid-template-columns: 1fr; }
+  .about-img img { height: 400px; }
+  .about-badge { right: 12px; bottom: 12px; }
+  .gallery { grid-template-columns: repeat(2, 1fr); }
+  .gallery figure:nth-child(1) { grid-column: span 2; }
+  .landmarks { grid-template-columns: 1fr; }
+  section { padding: 82px 6%; }
+}
+@media (max-width: 860px) {
+  .burger { display: block; }
+  nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 80%;
+    max-width: 320px;
+    height: 100vh;
+    background: var(--green-dark);
+    flex-direction: column;
+    justify-content: center;
+    gap: 24px;
+    z-index: 110;
+    transition: right .4s var(--ease);
+    box-shadow: -10px 0 36px rgba(0, 0, 0, 0.45);
+  }
+  nav.open { right: 0; }
+  .hero .logo-big { height: 104px; }
+  .form-row { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<div class="nav-backdrop" id="navBackdrop"></div>
+
+<header id="top">
+  <a class="brand" href="#top"><img src="images/logo.png" alt="Ndaru Luxury Suites by Le Muguet"></a>
+  <button class="burger" id="burger" aria-label="Toggle Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav id="nav">
+    <a href="#about">About</a>
+    <a href="#suites">Suites</a>
+    <a href="#amenities">Amenities</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+    <div class="currency-toggle" role="group" aria-label="Currency selector">
+      <button type="button" class="active" data-currency="RWF">RWF</button>
+      <button type="button" data-currency="USD">USD</button>
+    </div>
+    <button type="button" class="nav-cta open-booking">Book Now</button>
+  </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <img class="logo-big" src="images/logo.png" alt="Ndaru Luxury Suites logo">
+    <p class="eyebrow">2a KG 519 St &middot; Nyarutarama &middot; Kigali</p>
+    <h1>Rwandan Warmth,<br><em>Refined Luxury</em></h1>
+    <p class="sub">A boutique hotel and serviced-suite sanctuary roughly 100 m from MTN Center Kigali—featuring an outdoor pool, spa, Rooftop BBQ &amp; Bar, and complimentary full breakfast.</p>
+    <button type="button" class="btn open-booking">Reserve Your Suite</button>
+    <a class="btn ghost" href="#suites">Explore Rooms &amp; Suites</a>
+  </div>
+</div>
+
+<!-- QUICK BOOKING BAR -->
+<form class="booking-bar" id="quickBooking">
+  <div class="bb-field">
+    <label for="qb-in">Check-in (from 2:00 PM)</label>
+    <input type="date" id="qb-in" required>
+  </div>
+  <div class="bb-field">
+    <label for="qb-out">Check-out (by 11:00 AM)</label>
+    <input type="date" id="qb-out" required>
+  </div>
+  <div class="bb-field">
+    <label for="qb-suite">Room / Suite</label>
+    <select id="qb-suite">
+      <option value="Single Room">Single Room</option>
+      <option value="Double / Twin Room">Double / Twin Room</option>
+      <option value="Deluxe Suite" selected>Deluxe Suite</option>
+      <option value="Executive Suite">Executive Suite</option>
+      <option value="2-Bedroom Apartment / Family Suite">2-Bedroom Family Suite</option>
+    </select>
+  </div>
+  <div class="bb-field">
+    <label for="qb-guests">Guests</label>
+    <select id="qb-guests">
+      <option value="1 Adult">1 Adult</option>
+      <option value="2 Adults" selected>2 Adults</option>
+      <option value="3 Adults">3 Adults</option>
+      <option value="4 Guests (Family)">4 Guests (Family)</option>
+    </select>
+  </div>
+  <button type="submit" class="bb-submit">Check Rate</button>
+</form>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="about-img reveal">
+      <img src="images/about.jpg" alt="Ndaru Luxury Suites courtyard">
+      <div class="about-badge"><b>8.7</b><span>Agoda Rated</span></div>
+    </div>
+    <div class="about-text reveal">
+      <p class="eyebrow" style="color:var(--gold-dark)">Welcome to Ndaru</p>
+      <h2>Calm boutique living in the heart of Nyarutarama</h2>
+      <p>Ndaru Luxury Suites by Le Muguet combines genuine Rwandan warmth with modern serviced comfort. Start every morning with our complimentary full breakfast (6:00 AM–10:30 AM), unwind in the sauna, steam room, or outdoor swimming pool, and enjoy evening dining at our Rooftop BBQ &amp; Bar.</p>
+      <p>Our 24-hour staffed reception and concierge team—including Godfrey, Ines, Janet, and Glassan—are known for personal care, from airport shuttle coordination to every detail of your Kigali stay.</p>
+      <div class="landmarks">
+        <div><strong>MTN Center Kigali</strong>~100 m walk</div>
+        <div><strong>Crown Conference Hall</strong>0.68 km</div>
+        <div><strong>Kigali Convention Centre</strong>~4.9 km (8-min drive)</div>
+        <div><strong>Kigali International Airport</strong>~5–6.6 km</div>
+      </div>
+      <div class="stats">
+        <div><b>4.4/5</b><span>Google &middot; 126</span></div>
+        <div><b>8.3/10</b><span>Booking.com &middot; 357</span></div>
+        <div><b>24/7</b><span>Front desk</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUITES -->
+<section id="suites" class="suites">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow">Accommodations</p>
+      <h2>Rooms &amp; Suites</h2>
+      <div class="orn"><i></i></div>
+      <p class="lead">Typical online rates range from ~$87–$105+ USD / night (approx. RWF 120,000–145,000+). All stays include complimentary full breakfast, free Wi-Fi (25+ Mbps), pool, and gym access.</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="pic">
+          <span class="tag">Solo Stay</span>
+          <img src="images/suite1.jpg" alt="Single Room">
+        </div>
+        <div class="body">
+          <h3>Single Room</h3>
+          <div class="size">30 m² (323 ft²) &middot; 1 Twin Bed</div>
+          <p>Thoughtfully designed solo accommodation featuring a private bathroom, balcony, flat-screen TV, workspace, and high-speed Wi-Fi.</p>
+          <div class="perks"><span>Private Balcony</span><span>Workspace</span><span>Free Wi-Fi</span><span>Breakfast</span></div>
+          <div class="row">
+            <span class="price" data-rwf="120000">RWF 120,000 <small>/ night</small></span>
+            <button type="button" class="reserve-btn open-booking" data-suite="Single Room">Inquire</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="pic">
+          <span class="tag">Flexible Bedding</span>
+          <img src="images/suite2.jpg" alt="Double or Twin Room">
+        </div>
+        <div class="body">
+          <h3>Double / Twin Room</h3>
+          <div class="size">35 m² (377 ft²) &middot; 1 Queen or 2 Twin Beds</div>
+          <p>Bright, airy room with air conditioning, private bathroom, 40" flat-screen TV, and laptop-friendly workspace.</p>
+          <div class="perks"><span>AC</span><span>40" Smart TV</span><span>Laptop Desk</span><span>Breakfast</span></div>
+          <div class="row">
+            <span class="price" data-rwf="125634">RWF 125,634 <small>/ night</small></span>
+            <button type="button" class="reserve-btn open-booking" data-suite="Double / Twin Room">Reserve</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="pic">
+          <span class="tag">Most Popular</span>
+          <img src="images/suite1.jpg" alt="Deluxe Suite">
+        </div>
+        <div class="body">
+          <h3>Deluxe Suite</h3>
+          <div class="size">40 m² (431 ft²) &middot; 1 Queen or King Bed</div>
+          <p>Our signature suite with a private balcony, dedicated desk, air conditioning, comfortable sitting area, and full breakfast.</p>
+          <div class="perks"><span>Private Balcony</span><span>Sitting Area</span><span>AC</span><span>Breakfast</span></div>
+          <div class="row">
+            <span class="price" data-rwf="135000">RWF 135,000 <small>/ night</small></span>
+            <button type="button" class="reserve-btn open-booking" data-suite="Deluxe Suite">Reserve</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="pic">
+          <span class="tag">Extended Stay</span>
+          <img src="images/suite2.jpg" alt="Executive Suite with kitchenette">
+        </div>
+        <div class="body">
+          <h3>Executive Suite</h3>
+          <div class="size">40 m² &middot; 1 King or Queen Bed</div>
+          <p>Spacious layout featuring a fitted kitchenette and breakfast bar, tailored for business travelers and longer stays in Kigali.</p>
+          <div class="perks"><span>Kitchenette</span><span>Breakfast Bar</span><span>Workspace</span><span>Breakfast</span></div>
+          <div class="row">
+            <span class="price" data-rwf="144162">RWF 144,162 <small>/ night</small></span>
+            <button type="button" class="reserve-btn open-booking" data-suite="Executive Suite">Reserve</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="pic">
+          <span class="tag">Families &amp; Groups</span>
+          <img src="images/suite3.jpg" alt="2-Bedroom Apartment Family Suite">
+        </div>
+        <div class="body">
+          <h3>2-Bedroom Apartment / Family Suite</h3>
+          <div class="size">Sleeps 4 &middot; King + Queen Beds</div>
+          <p>Generous two-bedroom layout with a separate lounge and peaceful garden views, ideal for families and small groups.</p>
+          <div class="perks"><span>Separate Lounge</span><span>Garden View</span><span>Sleeps 4</span><span>Breakfast</span></div>
+          <div class="row">
+            <span class="price">Custom Rate <small>/ night</small></span>
+            <button type="button" class="reserve-btn open-booking" data-suite="2-Bedroom Apartment / Family Suite">Inquire</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="note">Rates shown are indicative estimates and may vary by season and date. Message us on WhatsApp for the best direct rate.</p>
+  </div>
+</section>
+
+<!-- AMENITIES -->
+<section id="amenities" class="dark">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow">Hotel Comforts</p>
+      <h2>Confirmed Amenities &amp; Facilities</h2>
+      <div class="orn"><i></i></div>
+    </div>
+    <div class="amen">
+      <div class="amen-item reveal">
+        <svg viewBox="0 0 24 24"><path d="M2 16c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2 2-2 4-2M2 20c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2 2-2 4-2M17 10V5a2 2 0 0 0-4 0m-6 5V7a2 2 0 0 1 4 0"/></svg>
+        <h3>Outdoor Pool &amp; Kids' Pool</h3>
+        <p>Relax by the outdoor swimming pool with a dedicated kids' pool area.</p>
+      </div>
+      <div class="amen-item reveal">
+        <svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8zm4-5v3m4-3v3m4-3v3"/></svg>
+        <h3>Complimentary Full Breakfast</h3>
+        <p>Served daily from 6:00 AM to 10:30 AM, plus an on-site café and room service.</p>
+      </div>
+      <div class="amen-item reveal">
+        <svg viewBox="0 0 24 24"><path d="M8 22h8M12 15v7M6 3h12l-1 7a5 5 0 0 1-10 0L6 3z"/></svg>
+        <h3>Restaurant &amp; Rooftop BBQ / Bar</h3>
+        <p>Halal, vegetarian, vegan, and gluten-free options available on request.</p>
+      </div>
+      <div class="amen-item reveal">
+        <svg viewBox="0 0 24 24"><path d="M12 3c-2.5 4-6 6.5-6 10a6 6 0 0 0 12 0c0-3.5-3.5-6-6-10z"/></svg>
+        <h3>Spa, Sauna &amp; Steam Room</h3>
+        <p>Full wellness center with massage treatments, sauna, and steam room.</p>
+      </div>
+      <div class="amen-item reveal">
+        <svg viewBox="0 0 24 24"><path d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11"/></svg>
+        <h3>Fitness Center &amp; Yoga</h3>
+        <p>Well-equipped gym alongside scheduled yoga classes for guests.</p>
+      </div>
+      <div class="amen-item reveal">
+        <svg viewBox="0 0 24 24"><path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></svg>
+        <h3>High-Speed Wi-Fi &amp; Parking</h3>
+        <p>Free Wi-Fi (25+ Mbps), free secured self-parking, and 24-hour front desk.</p>
+      </div>
+      <div class="amen-item reveal">
+        <svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4M9 9v.01M9 12v.01M9 15v.01M9 18v.01"/></svg>
+        <h3>Banquet &amp; Conference Hall</h3>
+        <p>Dedicated event and meeting space ideal for Kigali business gatherings.</p>
+      </div>
+      <div class="amen-item reveal">
+        <svg viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>
+        <h3>Airport Shuttle, ATM &amp; Laundry</h3>
+        <p>Airport transfer coordination, on-site ATM, and convenient laundry facilities.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="head reveal"><p class="eyebrow">Gallery</p><h2>A Glimpse of Ndaru</h2><div class="orn"><i></i></div></div>
+    <div class="gallery reveal" id="galleryGrid">
+      <figure data-caption="Pool & Main Residence"><img src="images/hero.jpg" alt="Pool and hotel"></figure>
+      <figure data-caption="Outdoor Swimming Pool"><img src="images/pool.jpg" alt="Pool from above"></figure>
+      <figure data-caption="Courtyard Arches"><img src="images/about.jpg" alt="Courtyard"></figure>
+      <figure data-caption="Deluxe Suite Bedroom"><img src="images/suite1.jpg" alt="Bedroom"></figure>
+      <figure data-caption="Executive Kitchenette Suite"><img src="images/suite2.jpg" alt="Kitchenette suite"></figure>
+      <figure data-caption="Family Suite Lounge"><img src="images/suite3.jpg" alt="Lounge"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+  <button class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+  <button class="lb-prev" id="lbPrev" aria-label="Previous image">&#8249;</button>
+  <img src="" alt="" id="lbImg">
+  <div class="lb-cap" id="lbCap"></div>
+  <button class="lb-next" id="lbNext" aria-label="Next image">&#8250;</button>
+</div>
+
+<!-- REVIEWS -->
+<section id="reviews" class="reviews-sec">
+  <div class="wrap">
+    <div class="head reveal"><p class="eyebrow">Verified Ratings &amp; Reviews</p><h2>Loved Across Platforms</h2><div class="orn"><i></i></div></div>
+    <div class="score reveal">
+      <div><b>4.4 / 5</b><span>Google &middot; 126 reviews</span></div>
+      <div><b>8.3 / 10</b><span>Booking.com &middot; 357 reviews</span></div>
+      <div><b>8.7 / 10</b><span>Agoda</span></div>
+      <div><b>8.0 / 10</b><span>Trip.com</span></div>
+    </div>
+    <div class="subscores reveal">
+      <span>Booking.com Breakdown: Location <strong>9.0</strong></span>
+      <span>Staff <strong>8.9</strong></span>
+      <span>Cleanliness <strong>8.7</strong></span>
+      <span>Comfort <strong>8.7</strong></span>
+      <span>Value <strong>8.5</strong></span>
+      <span>Expedia Cleanliness <strong>9.6</strong></span>
+      <span>Expedia Amenities <strong>9.4</strong></span>
+    </div>
+    <div class="reviews">
+      <div class="review reveal">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>This is easily one of the cleanest and most comfortable rooms I have stayed in... Special thank you to Godfrey from desk manager and Ines Front desk.</p>
+        <div class="who">Brandon<small>Expedia &middot; Dec 2025</small></div>
+      </div>
+      <div class="review reveal">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>They offer free transfer from the airport which makes total difference in the service. Big and comfortable rooms.</p>
+        <div class="who">Rui, Mozambique<small>Booking.com</small></div>
+      </div>
+      <div class="review reveal">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>The Pool, the gym and the spa are very good and the food is yummy. I highly recommend the place.</p>
+        <div class="who">Raghdan, Iraq<small>Booking.com</small></div>
+      </div>
+      <div class="review reveal">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>Very clean, staff are polite and helpful and the location is in a good neighbourhood.</p>
+        <div class="who">Wekesa, Kenya<small>Booking.com</small></div>
+      </div>
+      <div class="review reveal">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>Tucked away from the streets this is a lovely getaway place. Quiet and tidy.</p>
+        <div class="who">Verified Guest<small>Hotels.com</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="dark">
+  <div class="wrap">
+    <div class="head reveal"><p class="eyebrow">Contact &amp; Policies</p><h2>Plan Your Stay</h2><div class="orn"><i></i></div></div>
+    <div class="contact-grid">
+      <div class="info reveal">
+        <h3>Ndaru Luxury Suites by Le Muguet</h3>
+        <div class="item"><small>Address</small><p>2a KG 519 St, Nyarutarama<br>Kigali, Rwanda</p></div>
+        <div class="item"><small>Phone &amp; WhatsApp</small><a href="tel:+250788167904">+250 788 167 904 (0788 167 904)</a></div>
+        <div class="item"><small>Email</small><a href="mailto:ndaruluxurybylemuguet@gmail.com">ndaruluxurybylemuguet@gmail.com</a></div>
+        <div class="item"><small>Check-in &amp; Check-out</small><p>Check-in from 2:00 PM (14:00) &middot; Check-out by 11:00 AM (11:00)</p></div>
+        <div class="policies-note">
+          <strong>Payments Accepted:</strong> Cash, Visa, Mastercard, Diners Club<br>
+          <strong>Pet Policy:</strong> Pets not allowed<br>
+          <strong>Accessibility Note:</strong> Property does not have elevators.
+        </div>
+        <div>
+          <button type="button" class="btn open-booking">Book via WhatsApp</button>
+          <a class="btn ghost" href="tel:+250788167904">Call Reception</a>
+        </div>
+      </div>
+      <div class="map reveal">
+        <iframe src="https://www.google.com/maps?q=Ndaru+Luxury+Suites,+2a+KG+519+St,+Kigali,+Rwanda&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map to Ndaru Luxury Suites"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <img src="images/logo.png" alt="Ndaru Luxury Suites by Le Muguet">
+  <div class="links">
+    <a href="#about">About</a><a href="#suites">Suites</a><a href="#amenities">Amenities</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+  </div>
+  <p>2a KG 519 St, Nyarutarama, Kigali, Rwanda</p>
+  <p>+250 788 167 904 &middot; ndaruluxurybylemuguet@gmail.com</p>
+  <p style="margin-top:20px">&copy; 2026 Ndaru Luxury Suites by Le Muguet. All rights reserved.</p>
+</footer>
+
+<!-- BOOKING MODAL -->
+<div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button type="button" class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <h3 id="modalTitle">Reserve Your Stay</h3>
+    <p class="sub">Complete your details to send a direct booking request to our 24-hour front desk on WhatsApp.</p>
+    <form id="bookingForm">
+      <div class="form-group">
+        <label for="m-name">Full Name</label>
+        <input type="text" id="m-name" placeholder="Your name" required>
+      </div>
+      <div class="form-group">
+        <label for="m-suite">Room / Suite</label>
+        <select id="m-suite">
+          <option value="Single Room">Single Room</option>
+          <option value="Double / Twin Room">Double / Twin Room</option>
+          <option value="Deluxe Suite">Deluxe Suite</option>
+          <option value="Executive Suite">Executive Suite</option>
+          <option value="2-Bedroom Apartment / Family Suite">2-Bedroom Apartment / Family Suite</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="m-in">Check-in</label>
+          <input type="date" id="m-in" required>
+        </div>
+        <div class="form-group">
+          <label for="m-out">Check-out</label>
+          <input type="date" id="m-out" required>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="m-guests">Guests</label>
+        <select id="m-guests">
+          <option value="1 Adult">1 Adult</option>
+          <option value="2 Adults" selected>2 Adults</option>
+          <option value="3 Adults">3 Adults</option>
+          <option value="4 Guests (Family)">4 Guests (Family)</option>
+        </select>
+      </div>
+      <div class="estimate-box">
+        <span id="estLabel">Estimated total (1 night)</span>
+        <strong id="estTotal">RWF 135,000</strong>
+      </div>
+      <button type="submit" class="btn">Send Booking on WhatsApp</button>
+    </form>
+  </div>
+</div>
+
+<!-- FLOATING WHATSAPP -->
+<a class="wa" href="https://wa.me/250788167904" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82
